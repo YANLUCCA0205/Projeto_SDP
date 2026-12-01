@@ -1,0 +1,26 @@
+.venv
+.git
+# "**/" é necessário: sem ele, o padrão vale só para a raiz do contexto e não alcança app/__pycache__ etc.
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.env
+runs
+data
+received
+results
+dataset/images
+dataset/labels
+dataset/to_annotate
+tests
+
+# Pesos: a API os lê do volume ./models montado pelo compose; não devem ser embutidos na imagem
+models/*.pt
+# Experimentos, firmware, documentação e pesos soltos: a API não usa
+testes_reais
+weights
+/*.pt
+pattern_masks
+esp32-cam
+docs
+*.md
